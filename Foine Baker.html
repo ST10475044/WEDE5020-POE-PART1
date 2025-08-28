@@ -1,0 +1,162 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mmmereki's Foine Bakery</title>
+  <style>
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 300px; 
+  text-align: center;
+}
+
+.product-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+    body {
+      font-family: 'Aptos', sans-serif;
+      margin: 0;
+      background-color: #fff8f4;
+      color: #333;
+    }
+    header {
+      background-color: #ffd6c2;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-weight: 700;
+      font-size: 2.5em;
+      margin: 0;
+    }
+    nav {
+      background-color: #ffe5dc;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .products img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+    }
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 500px;
+      margin: auto;
+    }
+    input, textarea, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #ffb199;
+      border: none;
+      padding: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #ffd6c2;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mmereki's Foine Bakery</h1>
+    <p>Handcrafted sourdough, pastries & seasonal cakes – made with love in Polokwane</p>
+  </header>
+
+  <nav>
+    <a href="#story">Our Story</a>
+    <a href="#products">Products</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="story">
+    <h2>Our Story</h2>
+    <p>Founded in 2025, The Foine Bakery has become a beloved local bakery in Polokwane. We specialize in handcrafted sourdough, buttery pastries, and seasonal cakes made with locally sourced ingredients.</p>
+    <p><strong>Mission:</strong> To deliver fresh, artisanal baked goods made with love and local ingredients.</p>
+    <p><strong>Vision:</strong> To become the go-to bakery in Polokwane..</p>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product-item">
+        <img src="Sourdough.jpg" alt="Sourdough Bread" />
+        <h3>Sourdough Loaf</h3>
+        <p>Crusty, tangy, and fermented to perfection.</p>
+      </div>
+      <div class="product-item">
+        <img src="KOEK.jpg" alt="Pastries" />
+        <h3>Morning Pastries</h3>
+        <p>Flaky croissants, danishes, and seasonal specials.</p>
+      </div>
+      <div class="product-item">
+        <img src="coffee.jpg" alt="" />
+        <h3>Seasonal Cakes</h3>
+        <p>Check out our rotating cake menu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Place an Order</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <select required>
+        <option value="">Select Product</option>
+        <option>Sourdough Loaf</option>
+        <option>Koeksisters Box</option>
+        <option>Seasonal Cake</option>
+      </select>
+      <input type="date" required />
+      <textarea placeholder="Special requests..." rows="4"></textarea>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 27A Pietersburg Street, Polokwane, Limpopo, 0699</p>
+    <p>📞 015-575-2874</p>
+    <p>📧 Kgothatso@thefoinebakery.co.za</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 The Foine Bakery | Follow us on Instagram @thefoinebakeryplk</p>
+  </footer>
+
+</body>
+</html>
